@@ -1,0 +1,22 @@
+﻿<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="540" y1="0" x2="540" y2="1350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#083628" />
+      <stop offset="1" stop-color="#0E5A46" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)" />
+  <circle cx="920" cy="180" r="260" fill="#C9A227" fill-opacity="0.12" />
+  <circle cx="170" cy="1120" r="300" fill="#C9A227" fill-opacity="0.1" />
+  <rect x="68" y="72" width="944" height="1206" rx="34" fill="#0B3D2E" fill-opacity="0.44" stroke="#C9A227" stroke-opacity="0.3" />
+  <text x="140" y="260" fill="#F5C426" font-family="Arial, sans-serif" font-size="82" font-weight="700">Job Announcement</text>
+  <text x="140" y="352" fill="#F5C426" font-family="Arial, sans-serif" font-size="58" font-weight="700">Three Crowns Medical</text>
+  <text x="140" y="422" fill="#F4F7F5" font-family="Arial, sans-serif" font-size="58">recruits specialist doctors</text>
+  <text x="140" y="492" fill="#F4F7F5" font-family="Arial, sans-serif" font-size="58">for Saudi Arabia hospitals.</text>
+  <text x="140" y="602" fill="#C9A227" font-family="Arial, sans-serif" font-size="42">Tax-free salaries • Long-term growth</text>
+  <text x="140" y="664" fill="#DDE7E2" font-family="Arial, sans-serif" font-size="36">Licensed recruitment partner • Documents on request</text>
+  <rect x="140" y="736" width="800" height="420" rx="24" fill="#FAFAF8" fill-opacity="0.1" stroke="#FAFAF8" stroke-opacity="0.2" />
+  <circle cx="350" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+  <circle cx="544" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+  <circle cx="738" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+</svg>

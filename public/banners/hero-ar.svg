@@ -1,0 +1,22 @@
+﻿<svg width="1080" height="1350" viewBox="0 0 1080 1350" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="540" y1="0" x2="540" y2="1350" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#083628" />
+      <stop offset="1" stop-color="#0E5A46" />
+    </linearGradient>
+  </defs>
+  <rect width="1080" height="1350" fill="url(#bg)" />
+  <circle cx="180" cy="180" r="260" fill="#C9A227" fill-opacity="0.12" />
+  <circle cx="920" cy="1120" r="300" fill="#C9A227" fill-opacity="0.1" />
+  <rect x="68" y="72" width="944" height="1206" rx="34" fill="#0B3D2E" fill-opacity="0.44" stroke="#C9A227" stroke-opacity="0.3" />
+  <text x="938" y="250" text-anchor="end" fill="#F5C426" font-family="Tahoma, Arial, sans-serif" font-size="84" font-weight="700">إعلان وظيفي</text>
+  <text x="938" y="355" text-anchor="end" fill="#F5C426" font-family="Tahoma, Arial, sans-serif" font-size="56" font-weight="700">شركة التيجان الثلاثة الطبية</text>
+  <text x="938" y="430" text-anchor="end" fill="#F4F7F5" font-family="Tahoma, Arial, sans-serif" font-size="54">تعلن عن توظيف أطباء اختصاصيين</text>
+  <text x="938" y="500" text-anchor="end" fill="#F4F7F5" font-family="Tahoma, Arial, sans-serif" font-size="54">في مستشفيات داخل السعودية</text>
+  <text x="938" y="605" text-anchor="end" fill="#C9A227" font-family="Tahoma, Arial, sans-serif" font-size="40">رواتب تنافسية معفاة من الضرائب • نمو مهني</text>
+  <text x="938" y="668" text-anchor="end" fill="#DDE7E2" font-family="Tahoma, Arial, sans-serif" font-size="35">شريك توظيف مرخّص • المستندات متاحة عند الطلب</text>
+  <rect x="140" y="736" width="800" height="420" rx="24" fill="#FAFAF8" fill-opacity="0.1" stroke="#FAFAF8" stroke-opacity="0.2" />
+  <circle cx="350" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+  <circle cx="544" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+  <circle cx="738" cy="946" r="116" fill="#FAFAF8" fill-opacity="0.76" />
+</svg>
